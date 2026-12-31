@@ -1,0 +1,110 @@
+# One block per job, newest first. Separate blocks with a line containing only ---
+#
+#   logo      file name in the logos folder (leave blank to show the first letter)
+#   summary   the line shown on the closed box
+#   about, points   shown when someone clicks the box
+
+---
+title: Global Community and Chapters Lead
+org: Project NANDA
+logo: nanda.png
+summary: Lead community chapters in six places, with local leads and one shared playbook.
+about: Project NANDA builds open infrastructure for the Internet of AI Agents. It began at MIT.
+dates: Aug 2026 – Present
+points:
+  - Lead community chapters in London, Italy, the SF Bay Area, Bengaluru, Mumbai and Delhi
+  - Support local leads with a shared playbook, so chapters stay active and consistent
+  - Run the Bengaluru chapter directly, including programming, activation and local growth
+---
+title: Developer Relations Engineer
+org: Nasiko
+logo: nasiko.svg
+summary: Own positioning, go-to-market and developer relations for an open-source AI product.
+about: Nasiko is the open runtime for AI agents. Developers and teams use it to register, orchestrate, secure and observe their agents.
+dates: Dec 2025 – Present
+points:
+  - Own positioning and messaging for an open-source AI agent runtime, for both developers and B2B enterprise buyers
+  - Build and manage the go-to-market pipeline with reo.dev, from developer and account signals to closed deals
+  - Grew the project from 0 to 12k GitHub stars, with 100+ community contributions
+  - Hosted, supported or represented Nasiko at 19 hackathons, conferences and meetups in 2026, driving B2B pipeline, adoption and product feedback
+  - Built the community from scratch to 1,200+ members, plus a WhatsApp group of 500+ active developers
+  - Set up hackathon collaborations with Cursor and ElevenLabs, with Microsoft as venue partner, all from cold outreach
+  - Led buildathons across India and supported US market expansion, engaging 5,000+ AI and ML developers
+  - Work with Mastra, Firecrawl and reo.dev on joint go-to-market and integrations
+  - Lead product research and market requirements, and launched the beta tester programme
+---
+title: Growth and Developer Marketing Lead
+org: Ungate.AI and Whim.bet
+logo: whim-bet.jpg
+logo_background: full
+summary: Led growth and the mainnet launch, and supported the onboarding of 40+ enterprise operators.
+about: Ungate.AI is a decentralised AI platform built on EigenLayer.
+dates: Jul 2024 – Nov 2025
+points:
+  - Led the mainnet launch end to end: narrative, messaging framework and community strategy
+  - Built the operator-facing value proposition for an EigenLayer AVS platform, supporting onboarding of 40+ enterprise operators representing $7B+ in total value locked
+  - Wrote feature messaging and launch briefs with product and engineering across 6+ releases
+  - Ran funnel-driven launches, early-adopter onboarding and partnership programmes, growing the audience to 30,000+ followers
+---
+title: Growth and Community Lead
+org: Core DAO
+logo: core-dao.svg
+logo_background: dark
+summary: Grew the community from 1 to 5,000+ members across India and the CIS markets.
+about: Core is a Bitcoin sidechain secured by institutional and individual validators.
+dates: Feb 2024 – Jun 2024
+points:
+  - Repositioned a Bitcoin sidechain for institutional and individual validators, with messaging that fed into the roadmap
+  - Onboarded 40,000+ users through campaigns, generating 1M+ impressions and $50K+ in on-chain transaction volume
+  - Grew the community from 1 to 5,000+ engaged members across India and the CIS markets
+  - Ran the ecosystem partnership programme across 8+ integrations, with co-marketing and joint narratives
+  - Organised developer events at Token2049 and ETHMumbai
+---
+title: Marketing Manager
+org: Zeebu
+logo: zeebu.svg
+summary: Led marketing and positioning, and tripled brand visibility.
+about: Zeebu is a blockchain-based B2B payments and settlement platform for telecom companies.
+dates: Mar 2023 – Jan 2024
+points:
+  - Owned positioning and messaging architecture for a B2B payments platform, including the competitive positioning map and persona frameworks used by marketing and sales
+  - Ran launch strategy for three major releases, with launch briefs, messaging guides and sales enablement assets
+  - Tripled brand visibility through go-to-market, content, PR and SEO, and drove 10,000+ user onboardings
+  - Raised community engagement from 20% to 80%, and scaled channels to 30,000 and 53,000 members
+  - Led a team of four and a $10K+ branding and growth agency engagement, and owned PR for the product launch
+  - Led brand and partnership presence at Token2049 Singapore and World Blockchain Summit Dubai, and established partnerships with 15+ companies
+---
+title: Developer Adoption Manager, APAC
+org: Tezos
+logo: tezos.svg
+summary: Built a 1,200+ developer ecosystem across Asia-Pacific.
+about: Tezos is a layer 1 blockchain with on-chain governance.
+dates: Nov 2019 – Sep 2022
+points:
+  - Built a 1,200+ developer ecosystem across Asia-Pacific through programmes, grants and education partnerships
+  - Owned developer-facing positioning against Ethereum, Solana and other layer 1 platforms
+  - Ran hackathons, fellowships and education programmes across 10+ events, reaching 50,000+ people
+  - Turned 45% of event participants into active developers, and cut developer churn by 25% with community tiers and recognition
+  - Led a team of three and owned a $500K+ grants budget
+  - Ran an incubation programme with the APAC team for eight early-stage teams, including ctez and Tezotopia, which went on to raise seed funding
+  - Founded SheCrypt, which reached 200+ women developers and turned 35% into active contributors
+---
+title: Community Operations Specialist
+org: Headout
+logo: headout.svg
+summary: Ran the user research behind 5+ product launches.
+about: Headout is a booking platform for tours, attractions and experiences.
+dates: Jan 2018 – Oct 2019
+points:
+  - Ran NPS surveys, user research and feedback loops that shaped 5+ product launches
+  - Rewrote onboarding and activation messaging, lifting NPS by 18 points
+---
+title: Content Analyst
+org: Swiggy
+logo: swiggy.svg
+summary: Improved content quality across seven cities.
+about: Swiggy is one of India’s largest food delivery platforms.
+dates: Jun 2016 – Apr 2017
+points:
+  - Improved content accuracy by 22% and vendor satisfaction by 15% across seven cities
+  - Built audit and feedback frameworks that cut complaints by 20%

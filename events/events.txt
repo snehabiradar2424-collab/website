@@ -1,0 +1,200 @@
+# One block per event, in the order they should appear.
+#
+#   section  heading the event goes under
+#   title    name of the event
+#   venue    place and date
+#   tag      optional label, e.g. With ElevenLabs
+#   text     optional sentence or two
+#   photos   file names in events/photos, separated by commas (leave blank for none)
+#   link     address of the event page or a LinkedIn post (leave blank for none)
+#
+# To show an event with a photo on the Home page, add:
+#   work: 1       a place in Selected Works, 1 to 6, with
+#     labels      two short labels, separated by a comma
+#     position    which part of the photo to keep, 0% left to 100% right
+#   news: 1       a place in the Events section, 1 to 3
+# Within each section, events with photos come first.
+
+---
+section: Buildathons
+title: Talk-N-Ops AI-Buildathon
+venue: 28 November 2026
+tag: With ElevenLabs
+photos: talk-n-ops-1.jpg
+work: 4
+labels: Buildathon, With ElevenLabs
+position: 50%
+link:
+---
+section: Buildathons
+title: Build-A-Thon at Microsoft
+venue: Hyderabad, 3 October 2026
+photos: microsoft-hyderabad-1.jpg
+work: 1
+labels: Buildathon, Hyderabad
+position: 85%
+link:
+---
+section: Buildathons
+title: Build-A-Thon at Anakin
+venue: Bengaluru, 20 September 2026
+photos: anakin-1.jpg
+work: 5
+labels: Buildathon, Bengaluru
+position: 75%
+link:
+---
+section: Buildathons
+title: Agent Arena Bangalore
+venue: Bengaluru, 26 June 2026
+text: Coordinated Nasiko’s role as ecosystem partner.
+photos:
+link:
+---
+section: Buildathons
+title: Cursor Buildathon
+venue: Colombo, 16–17 May 2026
+text: A hackathon collaboration with Cursor, set up from cold outreach.
+photos: cursor-colombo-1.jpg
+news: 1
+link:
+---
+section: Buildathons
+title: Hackathon at the Microsoft office
+venue: Bengaluru, 9 May 2026
+photos: microsoft-bengaluru-1.jpg
+link:
+---
+section: Buildathons
+title: Hackathon at IIT Roorkee
+venue: Roorkee, 18–19 April 2026
+photos: iit-roorkee-1.jpg
+link:
+---
+section: Buildathons
+title: DebugIt
+venue: IIT BHU, Varanasi, March 2026
+photos: iit-bhu-1.jpg
+link:
+---
+section: Buildathons
+title: Shipathon-2
+venue: IIT Delhi, 25–26 March 2026
+photos: shipathon-1.jpg
+link:
+---
+section: Buildathons
+title: Hackathon at IIT Dharwad
+venue: Dharwad, 7–8 March 2026
+photos: iit-dharwad-1.jpg
+link:
+---
+section: Buildathons
+title: Epoch x Nasiko
+venue: IIIT Sri City, 12 February 2026
+photos: iiit-sri-city-1.jpg
+work: 6
+labels: Hackathon, IIIT Sri City
+position: 35%
+link:
+---
+section: Conferences and meetups
+title: RSI Research Mixer
+venue: 24 October 2026
+photos: rsi-mixer-1.jpg
+link:
+---
+section: Conferences and meetups
+title: Open Source India
+venue: 7–8 October 2026
+text: Represented Nasiko at the company’s booth.
+photos: open-source-india-1.jpg, open-source-india-2.jpg
+work: 2
+labels: Conference, Booth
+position: 20%
+link:
+---
+section: Conferences and meetups
+title: Agentic Summer Bangalore
+venue: Bengaluru, 22 July 2026
+text: Led planning for the Nasiko booth and the team’s roles on the day.
+photos: agentic-summer-1.jpg
+news: 2
+link:
+---
+section: Conferences and meetups
+title: Mumbai Tech Week
+venue: Mumbai, 30–31 May 2026
+photos: mumbai-tech-week-1.jpg, mumbai-tech-week-2.jpg
+link:
+---
+section: Conferences and meetups
+title: Open Source Weekend
+venue: 4 April 2026
+photos: open-source-weekend-1.jpg
+work: 3
+labels: Meetup, April 2026
+position: 75%
+link:
+---
+section: Conferences and meetups
+title: AI Collective x Nasiko Meetup
+venue: 14 March 2026
+photos: ai-collective-1.jpg
+link:
+---
+section: Conferences and meetups
+title: AI DevCon India
+venue: 12–13 March 2026
+text: Represented Nasiko at the company’s booth.
+photos: ai-devcon-2.jpg, ai-devcon-1.jpg
+news: 3
+link:
+---
+section: Conferences and meetups
+title: India AI Impact Summit
+venue: Delhi, 16–20 February 2026
+photos: india-ai-summit-1.jpg
+link:
+---
+section: Web3 conferences
+title: Token2049 and ETHMumbai
+venue: Core DAO, 2024
+text: Organised developer events to bring builders into the Core ecosystem.
+photos:
+link:
+---
+section: Web3 conferences
+title: Token2049 Singapore
+venue: Zeebu, 2023
+text: Led brand and partnership presence.
+photos:
+link:
+---
+section: Web3 conferences
+title: World Blockchain Summit
+venue: Zeebu, Dubai, November 2023
+text: Led brand and partnership presence.
+photos: world-blockchain-summit-1.jpg
+link:
+---
+section: Programmes and podcast
+title: AI Frontier Talks
+venue: Nasiko and Project NANDA
+text: Host of the interview series, a podcast collaboration between Nasiko and Project NANDA.
+photos:
+link:
+---
+section: Programmes and podcast
+title: SheCrypt
+venue: Tezos, Asia-Pacific
+text: Founded this programme for women builders. It reached 200+ women developers, and 35% became active contributors.
+photos:
+link:
+---
+section: Programmes and podcast
+title: Tezos hackathons and fellowships
+venue: Asia-Pacific, 2019 to 2022
+text: Designed and ran hackathons, fellowships and education programmes across 10+ events.
+photos:
+link:

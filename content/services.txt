@@ -1,0 +1,19 @@
+# The services on the Home page, one block each.
+#   photos   three file names from events/photos
+
+---
+title: Product marketing
+text: Positioning, messaging, personas and competitive analysis that make a technical product easy to understand and easy to choose.
+photos: open-source-india-2.jpg, ai-devcon-1.jpg, world-blockchain-summit-1.jpg
+---
+title: Growth marketing
+text: Campaigns, funnels, onboarding and content that turn attention into active users.
+photos: talk-n-ops-1.jpg, iiit-sri-city-1.jpg, rsi-mixer-1.jpg
+---
+title: B2B marketing and pipeline
+text: Value propositions, sales enablement and signal-based pipeline for enterprise buyers.
+photos: agentic-summer-1.jpg, india-ai-summit-1.jpg, mumbai-tech-week-2.jpg
+---
+title: Developer relations
+text: Strategy and day-to-day execution: contributor programmes, documentation, advocacy and feedback to product.
+photos: iit-dharwad-1.jpg, ai-collective-1.jpg, anakin-1.jpg

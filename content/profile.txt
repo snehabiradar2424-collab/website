@@ -1,0 +1,58 @@
+# Your name, introduction and contact details.
+#
+# How to edit:
+#   name: value          one line per field
+#   name:                a list; put each item on its own line starting with "  - "
+#   **bold**   _italic_   ==highlight==   [link text](https://address)
+
+name: Sneha Biradar
+tagline: Growth, Product Marketing and Developer Relations
+domain: snehabiradar.in
+email: snehabiradar2424@gmail.com
+linkedin: https://www.linkedin.com/in/snehabiradar2424
+x: https://x.com/isnehabiradar
+# Put a photo in the content folder and write its file name here.
+# A photo on a plain white background looks best: the white blends into the grey panel.
+photo: sneha.webp
+
+# ---- Home ----
+home_description: Sneha Biradar takes technical products to market. Growth, product marketing, B2B go-to-market and developer relations across AI infrastructure, Web3 and SaaS.
+# Three short notes under your name, each written as  label | text
+meta:
+  - What I do | Growth, Product Marketing and Developer Relations
+  - Based in | Bengaluru, India
+  - Open to | Fractional roles, consulting and projects
+statement: I take technical products to market and build the audience around them
+works_text: Hackathons, buildathons and conferences I’ve organised, hosted or been part of across India and beyond.
+services_text: I work with companies that have a technical product and need the right people to understand it, buy it and use it.
+companies_title: 8+ Years of Experience
+companies_text: Across AI infrastructure, Web3, B2B payments and consumer products, leading growth, marketing and developer relations. See [my experience](page:experience).
+# name | logo file | background (dark or full, only if needed)
+companies:
+  - Project NANDA | nanda.png
+  - Nasiko | nasiko.svg
+  - Ungate.AI
+  - Whim.bet | whim-bet.jpg | full
+  - Core DAO | core-dao.svg | dark
+  - Zeebu | zeebu.svg
+  - Tezos | tezos.svg
+  - Headout | headout.svg
+  - Swiggy | swiggy.svg
+highlights_text: Feedback from people I’ve worked with. Read more on [LinkedIn](https://www.linkedin.com/in/snehabiradar2424).
+faq_text: Quick answers about what I do and how we could work together. For anything else, email me.
+news_text: Where I’ve met developers and buyers in person. See [all 19 events from 2026](page:events).
+
+# ---- Bottom of every page ----
+footer_title: Have a product to take to market?
+
+# ---- Experience page ----
+education:
+  - BSc, Forensic Science | Jain University, India | 2015
+
+# ---- Lead lines for the other pages ----
+work_description: Growth, product marketing, B2B go-to-market, developer relations and event work by Sneha Biradar, with results.
+work_lead: What I’ve done, grouped by the kind of work and with the results.
+experience_description: Sneha Biradar’s work experience across Nasiko, Project NANDA, Ungate.AI, Core DAO, Zeebu, Tezos, Headout and Swiggy.
+experience_lead: Growth, marketing, product marketing and developer relations across AI infrastructure, Web3, B2B payments and consumer products.
+events_description: Hackathons, conferences, programmes and podcasts led or supported by Sneha Biradar.
+events_lead: Hackathons, conferences and meetups I’ve organised, hosted or been part of.

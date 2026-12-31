@@ -1,0 +1,34 @@
+# Feedback on the Home page, in order.
+#   quote      the line shown on the card (their own words)
+#   full       the whole recommendation, one line per paragraph. Shown when someone clicks "Read full feedback".
+#              Leave it out when the quote is already the whole thing.
+#   name, relation
+
+---
+quote: Her feedback was always the right kind of correction — clear, constructive, and focused on making the work better.
+full:
+  - I was working under Sneha during my tenure at Zeebu. She was genuinely good to work with. Her feedback was always the right kind of correction — clear, constructive, and focused on making the work better.
+  - What stood out most was how she led as a team. She always sought input from everyone, listened properly, and made decisions together rather than top-down. She truly believes in teamwork, and that showed in how supported and involved we all felt.
+name: Juhi V
+relation: Reported to me at Zeebu
+---
+quote: Her strong work ethic and hard work made her one of the top performers on the team.
+full:
+  - Sneha reported to me for over a year at Headout, where she was a Community Operations Associate, and it was a pleasure working with her.
+  - What stood out most was her dependability. I could always count on her to get the job done. She learnt the entire ops setup quickly, picked things up from her early challenges and went on to excel at it.
+  - Her strong work ethic and hard work made her one of the top performers on the team. She also conducted herself professionally throughout.
+  - I would gladly recommend Sneha to any team looking for someone they can rely on.
+name: Abhay Pawar
+relation: My manager at Headout
+---
+quote: What I particularly appreciate is her ability to take ownership, collaborate effectively with the team, and consistently deliver quality work.
+full:
+  - I had the pleasure of working with Sneha, and it was a great experience. She is highly dedicated, proactive, and skilled at what she does.
+  - What I particularly appreciate is her ability to take ownership, collaborate effectively with the team, and consistently deliver quality work. Her positive attitude, problem-solving skills, and willingness to go the extra mile make her a valuable team member.
+  - I’d happily recommend Sneha to any team looking for a dependable and talented professional. Wishing her continued success!
+name: Vaishnavi Sawant
+relation: Same team at Tezos
+---
+quote: Sneha is exceptionally good at coming up with creative ideas for growing tech communities. I’d 100% recommend her.
+name: Ishita Pandey
+relation: Reported to me at Zeebu

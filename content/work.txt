@@ -1,0 +1,77 @@
+# One block per kind of work.
+#   facts   up to three figures, written as  number | what it is
+#   points  what you did, one line each
+
+---
+title: Product marketing
+text: Positioning, messaging and launches for products that take some explaining.
+facts:
+  - 3 | major releases launched at Zeebu
+  - 3x | brand visibility at Zeebu
+  - 5+ | product launches shaped by my research at Headout
+points:
+  - **Nasiko:** own positioning and messaging for developers and B2B enterprise buyers, turning agent architecture into language that works for engineers and for the people who approve the budget.
+  - **Zeebu:** built the messaging architecture, the competitive positioning map against remittance and crypto payment providers, and the persona frameworks used by marketing and sales. Ran launch strategy for three major releases.
+  - **Ungate.AI:** wrote feature messaging and launch briefs with product and engineering across 6+ releases, and led the mainnet launch end to end.
+  - **Core DAO:** repositioned a Bitcoin sidechain for institutional and individual validators, with messaging on network security and validator economics.
+  - **Tezos:** owned developer-facing positioning against Ethereum, Solana and other layer 1 platforms.
+---
+title: Growth marketing
+text: Campaigns, funnels and content that bring people in and get them started.
+facts:
+  - 40,000+ | users onboarded at Core DAO
+  - 10,000+ | users onboarded at Zeebu
+  - 30,000+ | followers reached at Ungate.AI and Whim.bet
+points:
+  - **Core DAO:** ran campaigns across India and the CIS markets that generated 1M+ impressions, 40,000+ new users and $50K+ in on-chain transaction volume.
+  - **Zeebu:** brought go-to-market, content, PR and SEO together, raised community engagement from 20% to 80%, and scaled channels to 30,000 and 53,000 members.
+  - **Ungate.AI and Whim.bet:** ran funnel-driven product launches and early-adopter onboarding.
+  - **Headout:** rewrote onboarding and activation messaging, lifting NPS by 18 points.
+---
+title: B2B go-to-market
+text: Value propositions, pipeline and sales material for enterprise buyers.
+facts:
+  - 40+ | enterprise operators onboarded at Ungate.AI
+  - $7B+ | total value locked they represent
+  - 15+ | company partnerships at Zeebu
+points:
+  - **Nasiko:** build and manage the go-to-market pipeline with reo.dev, tracking developer and account signals to qualify opportunities and turn them into closed deals. Enterprise events add qualified pipeline.
+  - **Ungate.AI:** built the operator-facing value proposition for an EigenLayer AVS platform around security, rewards and decentralisation. It supported enterprise onboarding and informed the roadmap.
+  - **Zeebu:** produced sales enablement assets, messaging guides and launch briefs for a B2B payments platform, and led a team of four plus an external agency.
+---
+title: Developer relations and community
+text: Communities built from the first member, and developers who stay.
+facts:
+  - 12k | GitHub stars at Nasiko, from zero
+  - 5,000+ | community members at Core DAO, from one
+  - 1,200+ | developers in the Tezos APAC ecosystem
+points:
+  - **Nasiko:** first and only DevRel hire. Built a community of 1,200+ members, a WhatsApp group of 500+ active developers and 100+ community contributions through challenges, buildathons and contributor programmes.
+  - **Tezos:** ran a $500K+ grants budget, turned 45% of event participants into active developers, and cut developer churn by 25% with community tiers and recognition.
+  - **Core DAO:** grew an engaged community across India and the CIS markets in five months.
+  - **Project NANDA:** lead chapters in London, Italy, the SF Bay Area, Bengaluru, Mumbai and Delhi through local leads and a shared playbook.
+---
+title: Partnerships
+text: Relationships taken from a first message to something delivered.
+points:
+  - **Nasiko:** hackathon collaborations with Cursor and ElevenLabs, Microsoft as venue partner, and joint go-to-market and integrations with Mastra, Firecrawl and reo.dev.
+  - **Core DAO:** ran the ecosystem partnership programme across 8+ integrations, with co-marketing and joint narratives.
+  - **Ungate.AI:** ran ecosystem partnership programmes alongside product launches.
+---
+title: Events and programmes
+text: Events planned around what happens next, for developers and enterprise teams.
+facts:
+  - 19 | hackathons, conferences and meetups with Nasiko in 2026
+  - 50,000+ | people reached through Tezos programmes
+  - 200+ | women developers in SheCrypt
+points:
+  - **Nasiko:** developer and enterprise events across India, plus buildathons and US expansion that engaged 5,000+ AI and ML developers.
+  - **Tezos:** hackathons, fellowships and education programmes, and an incubation programme with the APAC team for eight early-stage teams. ctez and Tezotopia went on to raise seed funding.
+  - **SheCrypt:** founded this programme for women builders at Tezos. 35% became active contributors.
+---
+title: Research and product feedback
+text: Finding out what people need, and making sure the product team hears it.
+points:
+  - **Nasiko:** lead product research and gather market requirements, and launched the beta tester programme to test demand before release.
+  - **Zeebu:** competitive and market analysis based on user interviews, which informed roadmap priorities.
+  - **Swiggy:** audit and feedback frameworks across seven cities that improved content accuracy by 22% and vendor satisfaction by 15%, and cut complaints by 20%.

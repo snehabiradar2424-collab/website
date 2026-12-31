@@ -1,0 +1,17 @@
+# Questions and answers on the Home page, in order.
+
+---
+question: What do you help companies with?
+answer: Product marketing, growth, B2B go-to-market, developer relations, community, partnerships and events.
+---
+question: How can we work together?
+answer: As a fractional lead inside your team, as a consultant, on one project from start to finish, or as a partner.
+---
+question: Do you only work with developer products?
+answer: No. I’ve worked on AI infrastructure, Web3 and B2B payments, and at consumer companies like Headout and Swiggy.
+---
+question: Which markets have you worked in?
+answer: I’m based in Bengaluru. I’ve run work across India, Asia-Pacific and the CIS markets, and supported expansion in the US.
+---
+question: What do I need to give you to get started?
+answer: A short note on your product, who you want to reach and where things stand today. Send it by email and we’ll take it from there.

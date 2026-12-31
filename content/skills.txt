@@ -1,0 +1,42 @@
+# One block per group of skills.
+
+---
+heading: Product marketing
+tags:
+  - Positioning and differentiation
+  - Messaging architecture
+  - Launch management
+  - Competitive analysis
+  - Buyer personas and ICP
+  - Value proposition design
+  - Sales enablement
+---
+heading: Growth and demand
+tags:
+  - Demand generation
+  - Funnel and conversion optimisation
+  - Multi-channel campaigns
+  - Content strategy
+  - SEO
+  - PR and launch communications
+  - Partner and co-marketing
+---
+heading: Developer relations and community
+tags:
+  - Community building from zero
+  - Open-source growth
+  - Contributor programmes
+  - Developer onboarding and retention
+  - Hackathons and buildathons
+  - Fellowships and grants
+  - Technical content and documentation
+---
+heading: Research, tools and leadership
+tags:
+  - Market and buyer research
+  - Customer interviews and surveys
+  - Beta programmes
+  - NPS and growth reporting
+  - Pipeline tracking (reo.dev)
+  - Google Analytics
+  - Team and agency management
